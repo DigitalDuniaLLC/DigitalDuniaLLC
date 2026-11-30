@@ -1,12 +1,12 @@
 # 👋 Welcome to Digital Dunia LLC on GitHub!
 
-🌐 **We turn ideas into SEO-smart, high-converting websites & content.**
+🌐 **We turn ideas into SEO & GEO/AEO-smart, high-converting websites & content.**
 
 ---
 
 ## 🚀 About Us
 
-**Digital Dunia LLC** is a boutique agency dedicated to helping solopreneurs, startups, and businesses thrive online with:
+**Digital Dunia LLC** is a SEO-boutique agency dedicated to helping solopreneurs, startups, and businesses thrive online with:
 
 - 📈 SEO-optimized website copy
 - ✍️ High-converting landing pages
@@ -56,24 +56,15 @@ We use GitHub to:
 
 ---
 
-## 🧡 Behind the Brand
-
-Digital Dunia was founded by a German-Kenyan couple with a mission to **combine creativity, global perspective, and tech** into services that *feel human and work hard*.
-
-📍 Based wherever WiFi is strong – currently: South Africa & Southeast Asia  
-📬 Always remote. Always personal.
-
----
-
 ## ☕ Let’s connect!
 
 Got a project? Curious about SEO or AI? Want Pinterest to finally *work* for your course?  
 Reach out – we love to collaborate.
 
-→ [www.digitaldunia.co](https://www.digitaldunia.co) *(Coming Soon)*  
+→ [www.digitalduniaseo.de](https://www.digitalduniaseo.de) 
 → [Email](mailto:hello@digitaldunia.co)  
 → [Pinterest](https://pinterest.com/digitalduniallc)  
-→ [LinkedIn](https://linkedin.com/company/digitalduniallc)
+→ [LinkedIn](https://www.linkedin.com/in/dunja-schmidt/)
 
 ---
 
