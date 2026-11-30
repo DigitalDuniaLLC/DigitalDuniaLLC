@@ -62,8 +62,7 @@ Got a project? Curious about SEO or AI? Want Pinterest to finally *work* for you
 Reach out – we love to collaborate.
 
 → [www.digitalduniaseo.de](https://www.digitalduniaseo.de) 
-→ [Email](mailto:hello@digitaldunia.co)  
-→ [Pinterest](https://pinterest.com/digitalduniallc)  
+→ [Email](mailto:hello@digitaldunia.co)   
 → [LinkedIn](https://www.linkedin.com/in/dunja-schmidt/)
 
 ---
